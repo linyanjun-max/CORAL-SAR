@@ -1,0 +1,14 @@
+{
+  "files": {
+    "calibration_negative.json": "90060e37dab0771806757a3f12a082afbd1e94684898053449e6a22e3fbeae58",
+    "evaluation.json": "af9a1f39bf4105acabb66b97c593067a3b4a1d2ea7d77a0d7870cef279c44526",
+    "export_extension.json": "cabf68efd0f9a17db182c994ab2cdca680fdd0b4ba52d80f0dc5fdd361485e93",
+    "metrics.json": "26920495cee6130c687429ece75862e65389439eee77ec95023a6129ae68083e",
+    "started.json": "097fd3e0709a978bba4f3fe4ccc42c2a55038b08e4bc4388f2dae09c0caef715",
+    "thresholds.json": "bcf305c9fcf5a735ef668ce69ba286926a624d217a9f53c968020023f8770f63"
+  },
+  "ours_allocator_applied": false,
+  "signature": "02e94bd1ce7dc3480ff31938725551347a90d305caa21a372b73f8ff33c7a067",
+  "standalone": true,
+  "test_accessed": false
+}

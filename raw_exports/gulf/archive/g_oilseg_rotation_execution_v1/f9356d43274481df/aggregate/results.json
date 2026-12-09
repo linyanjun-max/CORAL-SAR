@@ -1,0 +1,376 @@
+{
+  "all_folds_included": true,
+  "annotation_negative_images": 202,
+  "calibration_alarms_sum": 9,
+  "calibration_allowance_sum": 9,
+  "date_groups": 12,
+  "evaluation_images": 290,
+  "fold1_reused_zero_gain": true,
+  "independent_confirmation": false,
+  "inputs": {
+    "2": {
+      "results_sha256": "abdc2e436421f769e3162b689cf1b0d05dddc6c2fb0ad80d867706bab343a4d8",
+      "reused": false,
+      "source": "E:\\offshoreOil_experiment_archive\\external_material\\g_oilseg_rotation_execution_v1\\f9356d43274481df\\fold2\\score"
+    },
+    "3": {
+      "results_sha256": "d39303f30773753fe892c7580043f8f808fa6d692c956f7f61cbd036d5977b35",
+      "reused": false,
+      "source": "E:\\offshoreOil_experiment_archive\\external_material\\g_oilseg_rotation_execution_v1\\f9356d43274481df\\fold3\\score"
+    },
+    "4": {
+      "results_sha256": "5664886b38a33b635a72925d2426922dd96241e2a11ebda8d5ee83a9891f9060",
+      "reused": false,
+      "source": "E:\\offshoreOil_experiment_archive\\external_material\\g_oilseg_rotation_execution_v1\\f9356d43274481df\\fold4\\score"
+    },
+    "fold1": {
+      "results_sha256": "9e8adac065180291c7fcb7719e9a775bf3dccdd013506b0cb15a888cfd3cee46",
+      "reused": true,
+      "source": "E:\\offshoreOil_experiment_archive\\external_material\\g_oilseg_mechanism_scoring_v1\\f14a2d0b43ef282a"
+    }
+  },
+  "local_targets": 129,
+  "new_role_instances": 364,
+  "parent_mask_components": 51,
+  "per_fold": [
+    {
+      "fold": 1,
+      "local_targets": 16,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 5,
+          "opened_images": 5,
+          "parent_event_support": 3,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "GLOBAL_Q_OFFLINE": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 15,
+          "opened_images": 5,
+          "parent_event_support": 3,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 15,
+          "opened_images": 5,
+          "parent_event_support": 3,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 15,
+          "opened_images": 5,
+          "parent_event_support": 3,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        }
+      },
+      "parent_events": 4,
+      "strict_global_minus_K2": 0,
+      "strict_source_minus_K2": 0,
+      "tau": 0.9975033402442933
+    },
+    {
+      "fold": 2,
+      "local_targets": 22,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 14,
+          "annotation_negative_boxes": 20,
+          "annotation_negative_union_sum": 3.2430461407513755,
+          "boxes": 52,
+          "gate_local_target_count": 19,
+          "opened_images": 31,
+          "parent_event_support": 4,
+          "strict": 15,
+          "unknown": 1,
+          "weak": 19
+        },
+        "GLOBAL_Q_OFFLINE": {
+          "annotation_negative_alarms": 14,
+          "annotation_negative_boxes": 37,
+          "annotation_negative_union_sum": 3.5419472919854558,
+          "boxes": 114,
+          "gate_local_target_count": 19,
+          "opened_images": 31,
+          "parent_event_support": 5,
+          "strict": 18,
+          "unknown": 4,
+          "weak": 19
+        },
+        "K2": {
+          "annotation_negative_alarms": 14,
+          "annotation_negative_boxes": 48,
+          "annotation_negative_union_sum": 4.342547490320205,
+          "boxes": 114,
+          "gate_local_target_count": 19,
+          "opened_images": 31,
+          "parent_event_support": 4,
+          "strict": 17,
+          "unknown": 3,
+          "weak": 19
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 14,
+          "annotation_negative_boxes": 40,
+          "annotation_negative_union_sum": 3.628856067439664,
+          "boxes": 114,
+          "gate_local_target_count": 19,
+          "opened_images": 31,
+          "parent_event_support": 5,
+          "strict": 18,
+          "unknown": 6,
+          "weak": 19
+        }
+      },
+      "parent_events": 5,
+      "strict_global_minus_K2": 1,
+      "strict_source_minus_K2": 1,
+      "tau": 0.9590776562690736
+    },
+    {
+      "fold": 3,
+      "local_targets": 52,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 4,
+          "annotation_negative_union_sum": 0.6107157459405955,
+          "boxes": 23,
+          "gate_local_target_count": 30,
+          "opened_images": 14,
+          "parent_event_support": 5,
+          "strict": 8,
+          "unknown": 3,
+          "weak": 12
+        },
+        "GLOBAL_Q_OFFLINE": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.8706114381584052,
+          "boxes": 51,
+          "gate_local_target_count": 30,
+          "opened_images": 14,
+          "parent_event_support": 6,
+          "strict": 11,
+          "unknown": 3,
+          "weak": 17
+        },
+        "K2": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 10,
+          "annotation_negative_union_sum": 0.8559106623208371,
+          "boxes": 51,
+          "gate_local_target_count": 30,
+          "opened_images": 14,
+          "parent_event_support": 6,
+          "strict": 12,
+          "unknown": 4,
+          "weak": 17
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.8706114381584052,
+          "boxes": 51,
+          "gate_local_target_count": 30,
+          "opened_images": 14,
+          "parent_event_support": 6,
+          "strict": 11,
+          "unknown": 3,
+          "weak": 17
+        }
+      },
+      "parent_events": 36,
+      "strict_global_minus_K2": -1,
+      "strict_source_minus_K2": -1,
+      "tau": 0.9082641601562501
+    },
+    {
+      "fold": 4,
+      "local_targets": 39,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 9,
+          "annotation_negative_boxes": 39,
+          "annotation_negative_union_sum": 3.5613778825834284,
+          "boxes": 163,
+          "gate_local_target_count": 22,
+          "opened_images": 26,
+          "parent_event_support": 4,
+          "strict": 15,
+          "unknown": 10,
+          "weak": 18
+        },
+        "GLOBAL_Q_OFFLINE": {
+          "annotation_negative_alarms": 9,
+          "annotation_negative_boxes": 52,
+          "annotation_negative_union_sum": 3.6822820149164657,
+          "boxes": 215,
+          "gate_local_target_count": 22,
+          "opened_images": 26,
+          "parent_event_support": 4,
+          "strict": 15,
+          "unknown": 19,
+          "weak": 18
+        },
+        "K2": {
+          "annotation_negative_alarms": 9,
+          "annotation_negative_boxes": 57,
+          "annotation_negative_union_sum": 3.7209498275948167,
+          "boxes": 215,
+          "gate_local_target_count": 22,
+          "opened_images": 26,
+          "parent_event_support": 4,
+          "strict": 15,
+          "unknown": 17,
+          "weak": 18
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 9,
+          "annotation_negative_boxes": 56,
+          "annotation_negative_union_sum": 3.805823037335314,
+          "boxes": 215,
+          "gate_local_target_count": 22,
+          "opened_images": 26,
+          "parent_event_support": 4,
+          "strict": 15,
+          "unknown": 16,
+          "weak": 18
+        }
+      },
+      "parent_events": 6,
+      "strict_global_minus_K2": 0,
+      "strict_source_minus_K2": 0,
+      "tau": 0.0040116491727530965
+    }
+  ],
+  "positive_images": 88,
+  "role_inference_instances": 492,
+  "study_signature": "f9356d43274481dff71b4981569363b2fdac1d3333f4ec660eae6da0b172f860",
+  "three_ledgers": {
+    "GLOBAL_Q_OFFLINE_vs_D_ONLY": {
+      "annotation_negative_alarms_added": 0,
+      "annotation_negative_alarms_withdrawn": 0,
+      "final_annotation_negative_alarms": 26,
+      "final_boxes": 395,
+      "final_parents": 18,
+      "final_strict": 49,
+      "parents_added": 2,
+      "parents_lost": 0,
+      "strict_added": 6,
+      "strict_lost": 0
+    },
+    "GLOBAL_Q_OFFLINE_vs_K2": {
+      "annotation_negative_alarms_added": 0,
+      "annotation_negative_alarms_withdrawn": 0,
+      "final_annotation_negative_alarms": 26,
+      "final_boxes": 395,
+      "final_parents": 18,
+      "final_strict": 49,
+      "parents_added": 1,
+      "parents_lost": 0,
+      "strict_added": 1,
+      "strict_lost": 1
+    },
+    "K2_vs_D_ONLY": {
+      "annotation_negative_alarms_added": 0,
+      "annotation_negative_alarms_withdrawn": 0,
+      "final_annotation_negative_alarms": 26,
+      "final_boxes": 395,
+      "final_parents": 17,
+      "final_strict": 49,
+      "parents_added": 1,
+      "parents_lost": 0,
+      "strict_added": 6,
+      "strict_lost": 0
+    },
+    "SOURCE_GROUP_Q_vs_D_ONLY": {
+      "annotation_negative_alarms_added": 0,
+      "annotation_negative_alarms_withdrawn": 0,
+      "final_annotation_negative_alarms": 26,
+      "final_boxes": 395,
+      "final_parents": 18,
+      "final_strict": 49,
+      "parents_added": 2,
+      "parents_lost": 0,
+      "strict_added": 6,
+      "strict_lost": 0
+    },
+    "SOURCE_GROUP_Q_vs_K2": {
+      "annotation_negative_alarms_added": 0,
+      "annotation_negative_alarms_withdrawn": 0,
+      "final_annotation_negative_alarms": 26,
+      "final_boxes": 395,
+      "final_parents": 18,
+      "final_strict": 49,
+      "parents_added": 1,
+      "parents_lost": 0,
+      "strict_added": 1,
+      "strict_lost": 1
+    }
+  },
+  "totals": {
+    "D_ONLY": {
+      "annotation_negative_alarms": 26,
+      "annotation_negative_boxes": 63,
+      "annotation_negative_union_sum": 7.4151397692754,
+      "boxes": 243,
+      "opened_images": 76,
+      "parent_event_support": 16,
+      "strict": 43,
+      "unknown": 14,
+      "weak": 54
+    },
+    "GLOBAL_Q_OFFLINE": {
+      "annotation_negative_alarms": 26,
+      "annotation_negative_boxes": 98,
+      "annotation_negative_union_sum": 8.094840745060326,
+      "boxes": 395,
+      "opened_images": 76,
+      "parent_event_support": 18,
+      "strict": 49,
+      "unknown": 26,
+      "weak": 59
+    },
+    "K2": {
+      "annotation_negative_alarms": 26,
+      "annotation_negative_boxes": 115,
+      "annotation_negative_union_sum": 8.919407980235858,
+      "boxes": 395,
+      "opened_images": 76,
+      "parent_event_support": 17,
+      "strict": 49,
+      "unknown": 24,
+      "weak": 59
+    },
+    "SOURCE_GROUP_Q": {
+      "annotation_negative_alarms": 26,
+      "annotation_negative_boxes": 105,
+      "annotation_negative_union_sum": 8.305290542933383,
+      "boxes": 395,
+      "opened_images": 76,
+      "parent_event_support": 18,
+      "strict": 49,
+      "unknown": 25,
+      "weak": 59
+    }
+  }
+}

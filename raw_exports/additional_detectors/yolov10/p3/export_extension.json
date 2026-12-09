@@ -1,0 +1,26 @@
+{
+  "checkpoint_sha256": "a077c103665e8bbbf011d9ab3b13f5ce568253d694989154cf7f624fed35d034",
+  "extension": {
+    "files": {
+      "README_ZH.md": "f3031581850b70be53b0765a2b8beaa6e53d5e42ad8b4d0fdd36a2f773274e1e",
+      "deim_export.py": "c93611cfdde9aee153e68e41ed90bfacab2c283c83f91b602cf13040f259d5af",
+      "guarded_cpu.py": "60bd0b055ba29bab31a2adda213ede3c65a8711137ca7c2ddd2cce5a9b5665ec",
+      "run_score.ps1": "59f83f909d4414f4f681e106dc9dd1aeff81407098184b3262a24ebcdcf0e611",
+      "score.py": "9599858340e372c0e9ce22854ba8cbd83127df0582c1eae9b20e2d3273f6a82e",
+      "selftest_score.py": "79b17aef9bad64ca99b69d344042f692fc985bdad03f4ba614ae4e9d98337e5a",
+      "start_scoring.ps1": "90f911c5d447405d7f006af6825b130d882f8e66ae3c36f59fd20f81f03593ce"
+    },
+    "signature": "a368be7b812cd955560190f06202e81ee1b3669324b7266a42e6231f21802515"
+  },
+  "finite_invalid_candidates_retained_as_zero_area": true,
+  "metrics_changed": false,
+  "native_box_ops_sha256": "0dbf49353060dadbe48ff6a97d72a4564a91d670b0da96ec4a2689ebdc9b594c",
+  "official_postprocessor_replaced": false,
+  "policy": "finite_negative_wh_to_zero_area_keep_scores_ranks_top100_v1",
+  "scientific_note": "Explicit export canonicalization; pinned native box_ops convention. Not a claim that the official postprocessor clamps signed widths.",
+  "source_signature": "02e94bd1ce7dc3480ff31938725551347a90d305caa21a372b73f8ff33c7a067",
+  "source_training": "E:\\offshoreOil_experiment_archive\\standalone_four_new_v5_resumed_03\\runs\\yolov10\\02e94bd1ce7dc348\\p3",
+  "source_training_completion_sha256": "5096d91d0721e128232bd2dcc34ea6ab3d0d35f77d82ed3bac8fbe97df9dca78",
+  "test_accessed": false,
+  "training_changed": false
+}

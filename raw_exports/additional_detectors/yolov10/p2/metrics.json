@@ -1,0 +1,22 @@
+{
+  "0.01": {
+    "accepted_boxes": 64,
+    "actual_false_alarm_rate": 0.0111731843575419,
+    "false_alarm_crops": 2,
+    "negative_crops": 179,
+    "strict_support": 8,
+    "tau": 0.7105457782745362,
+    "xml": 276
+  },
+  "0.05": {
+    "accepted_boxes": 573,
+    "actual_false_alarm_rate": 0.055865921787709494,
+    "false_alarm_crops": 10,
+    "negative_crops": 179,
+    "strict_support": 20,
+    "tau": 0.4882459938526154,
+    "xml": 276
+  },
+  "AP50": 0.02143167618900168,
+  "AP50_95": 0.008746085792635704
+}

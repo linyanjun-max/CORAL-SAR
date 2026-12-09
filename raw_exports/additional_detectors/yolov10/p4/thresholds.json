@@ -1,0 +1,14 @@
+{
+  "0.01": {
+    "allowed": 1,
+    "calibration_false_alarms": 1,
+    "negative_crops": 196,
+    "tau": 0.6134496927261354
+  },
+  "0.05": {
+    "allowed": 9,
+    "calibration_false_alarms": 9,
+    "negative_crops": 196,
+    "tau": 0.45894008874893194
+  }
+}

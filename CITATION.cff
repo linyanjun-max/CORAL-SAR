@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the CORAL manuscript and the original datasets when using these materials."
+title: "CORAL: A Coverage-Oriented Residual Allocation Layer for Fixed-Alarm SAR Oil Spill Localization"
+type: software
+authors:
+  - name: "CORAL authors"
+repository-code: "https://github.com/linyanjun-max/CORAL-SAR"
+url: "https://github.com/linyanjun-max/CORAL-SAR"
+version: "0.1.0-preparation"
