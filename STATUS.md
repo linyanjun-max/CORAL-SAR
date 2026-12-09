@@ -1,34 +1,31 @@
-# Private preparation status
+# Checked private preparation snapshot
 
-The owner requested private archival first. Repository: https://github.com/linyanjun-max/CORAL-SAR.
+Repository: https://github.com/linyanjun-max/CORAL-SAR. Keep visibility **Private**.
 
-| Material | Included form |
-|---|---|
-| Acquisition-disjoint DARTIS: 6 seeds × 4 folds | Portable candidate ZIPs with native scores, coordinates, references, calibration scores and archived results |
-| Historical R50: 6 seeds × 4 folds | Portable candidate ZIPs |
-| DEIM, D-FINE, Wholly-WOOD, YOLOv12-L, DEIMv2-S, Grounding DINO-T | Portable ZIPs, four folds each |
-| YOLOv10-B and RTMDet-L | Original JSON exports, thresholds, metrics and completion receipts under `raw_exports/additional_detectors/` |
-| Historical references | Original four-fold bundles under `raw_exports/historical_references/` |
-| Gulf of Mexico | Part of the original saved JSON inputs copied; completeness and remaining receipts are pending |
-| Existing allocation ledgers | Not yet copied into this folder; original locations are listed in the handoff note |
-| Selection and evaluation code | Portable draft plus archived implementation references |
+The missing saved-candidate materials have been consolidated into 21 portable ZIP archives: six primary repeats, six historical repeats, eight external detectors, and the complete Gulf held-date replay population. `provenance.json` binds 985 original source files and every portable archive.
 
-## Checks actually performed
+The independent JavaScript replay computes the allocation and scalar metrics for all 184 fold/request records, generates 21 native-candidate allocation ledgers, and compares the results with the original archived anchors. `allocation_ledgers/verification.json` records the final saved-output check. `release_completion.json` is written only after that check and the final file hashes pass.
 
-- A small selector self-test passed: linked product identifiers, closed gates, overlap discount, deterministic zero-priority ties and exact quota.
-- Copied files were checked against their source SHA256 during transfer. The final transfer manifest, full-folder checksums and ZIP readability pass were not reached.
-- The frozen data sources were not modified. No training, model forward or new image inference was performed.
+The primary strict-support contrasts match the archived results:
 
-## Pending before a verified public release
+| Calibration request | CORAL − per-crop K2 | CORAL − score pooling |
+|---|---:|---:|
+| 5% | +25.50 | +10.50 |
+| 1% | +24.33 | −0.67 |
 
-- Convert the remaining raw exports into the portable package schema.
-- Finish copying Gulf inputs and archived summaries/ledgers. See the handoff note outside this repository folder for source locations.
-- Consolidate the original-source hash ledger into the final provenance file.
-- Complete a full end-to-end portable replay and check the archived per-fold metrics and primary bootstrap values.
-- Generate the complete portable per-candidate allocation ledgers.
-- Remove machine-specific source paths from original JSON metadata before publication.
-- Finalize software/data licensing and the manuscript repository citation. No archival DOI exists yet.
+Original archived summaries and selected-row ledgers are also included under `archived_results/`.
 
-This snapshot is suitable for private transfer and continued preparation. It is not labeled as a verified public reproducibility release.
+## Exact verification scope
 
-Handoff inventory: 537 files, 161,217,603 bytes before subsequent documentation edits. All eight additional detectors are represented: six portable detector archives plus all four folds of YOLOv10-B and RTMDet-L in original JSON form.
+- Native candidates, protected sets, alarm identities, exact realized quota and deterministic tie rules are checked during replay.
+- The scalar implementation recomputes support counts, AP and area-related metrics and matches the archived anchors.
+- Gulf native selected-row lists are matched against the original ledgers.
+- Primary acquisition-component statistics and mean effects are recomputed and matched.
+- Bootstrap intervals are retained from the original statistical archive. Their acquisition-component inputs are independently recomputed, but the JavaScript verifier does not regenerate the 20,000 bootstrap draws.
+- The small Python self-test passed. A complete Python run was interrupted by local execution approval controls. The full checked entry point is `replay.mjs`, which does not load that Python environment.
+
+No detector was trained, no model was run, and no original image pixels or new test data were accessed.
+
+## Before a public release
+
+The owner still needs to choose the software license and final citation/DOI plan. Any legacy `raw_exports/` from the first private import is outside the checked portable snapshot and should be reviewed for local-path metadata before publication.

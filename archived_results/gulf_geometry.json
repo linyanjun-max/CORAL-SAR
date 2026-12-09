@@ -1,0 +1,7557 @@
+{
+  "dates": [
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": [
+            [
+              22,
+              1
+            ]
+          ]
+        },
+        "geometry_vs_K2": {
+          "gained": [
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [
+            [
+              22,
+              1
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "date": "20180821",
+      "evaluation_images": 56,
+      "fold": 1,
+      "half": "new_second_teacher",
+      "local_targets": 13,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 8,
+          "annotation_negative_boxes": 8,
+          "annotation_negative_union_sum": 2.307872157932991,
+          "boxes": 20,
+          "opened_images": 18,
+          "parent_event_support": 1,
+          "strict": 9,
+          "unknown": 0,
+          "weak": 11
+        },
+        "K2": {
+          "annotation_negative_alarms": 8,
+          "annotation_negative_boxes": 24,
+          "annotation_negative_union_sum": 3.079422963649119,
+          "boxes": 56,
+          "opened_images": 18,
+          "parent_event_support": 2,
+          "strict": 10,
+          "unknown": 0,
+          "weak": 11
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 8,
+          "annotation_negative_boxes": 19,
+          "annotation_negative_union_sum": 2.7299974552650137,
+          "boxes": 56,
+          "opened_images": 18,
+          "parent_event_support": 2,
+          "strict": 11,
+          "unknown": 1,
+          "weak": 11
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 8,
+          "annotation_negative_boxes": 24,
+          "annotation_negative_union_sum": 3.2741757549479944,
+          "boxes": 56,
+          "opened_images": 18,
+          "parent_event_support": 1,
+          "strict": 10,
+          "unknown": 1,
+          "weak": 11
+        },
+        "geometry": {
+          "annotation_negative_alarms": 8,
+          "annotation_negative_boxes": 20,
+          "annotation_negative_union_sum": 3.2093563587848015,
+          "boxes": 56,
+          "opened_images": 18,
+          "parent_event_support": 2,
+          "strict": 11,
+          "unknown": 1,
+          "weak": 11
+        }
+      },
+      "negative_images": 44,
+      "selected": {
+        "D_ONLY": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [
+            0
+          ],
+          "16": [],
+          "17": [],
+          "18": [
+            0
+          ],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0
+          ],
+          "3": [
+            0
+          ],
+          "30": [
+            0
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1
+          ],
+          "38": [],
+          "39": [],
+          "4": [
+            0
+          ],
+          "40": [
+            0
+          ],
+          "41": [
+            0
+          ],
+          "42": [
+            0
+          ],
+          "43": [
+            0,
+            1
+          ],
+          "44": [
+            0
+          ],
+          "45": [
+            0
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [
+            0
+          ],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [
+            0
+          ],
+          "7": [
+            0
+          ],
+          "8": [
+            0
+          ],
+          "9": []
+        },
+        "K2": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [
+            0,
+            1,
+            2
+          ],
+          "16": [],
+          "17": [],
+          "18": [
+            0,
+            1,
+            2
+          ],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            1,
+            2
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0,
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1,
+            2
+          ],
+          "30": [
+            0,
+            1,
+            2
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "38": [],
+          "39": [],
+          "4": [
+            0,
+            1,
+            2
+          ],
+          "40": [
+            0,
+            1,
+            2
+          ],
+          "41": [
+            0,
+            1,
+            2
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "44": [
+            0,
+            1,
+            2
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [
+            0,
+            1,
+            2
+          ],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [
+            0,
+            1,
+            2
+          ],
+          "7": [
+            0,
+            1,
+            2
+          ],
+          "8": [
+            0,
+            1,
+            2
+          ],
+          "9": []
+        },
+        "SOURCE_GROUP_Q": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "16": [],
+          "17": [],
+          "18": [
+            0,
+            1
+          ],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0
+          ],
+          "3": [
+            0,
+            1
+          ],
+          "30": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "38": [],
+          "39": [],
+          "4": [
+            0,
+            1
+          ],
+          "40": [
+            0
+          ],
+          "41": [
+            0,
+            1
+          ],
+          "42": [
+            0,
+            1
+          ],
+          "43": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "44": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [
+            0,
+            1,
+            2
+          ],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "7": [
+            0
+          ],
+          "8": [
+            0
+          ],
+          "9": []
+        },
+        "crop_geometry": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [
+            0,
+            3,
+            1
+          ],
+          "16": [],
+          "17": [],
+          "18": [
+            0,
+            1,
+            2
+          ],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            5,
+            4
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0,
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1,
+            2
+          ],
+          "30": [
+            0,
+            3,
+            1
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            4,
+            5
+          ],
+          "38": [],
+          "39": [],
+          "4": [
+            0,
+            1,
+            2
+          ],
+          "40": [
+            0,
+            1,
+            2
+          ],
+          "41": [
+            0,
+            1,
+            2
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "44": [
+            0,
+            3,
+            2
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [
+            0,
+            1,
+            2
+          ],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [
+            0,
+            3,
+            1
+          ],
+          "7": [
+            0,
+            1,
+            2
+          ],
+          "8": [
+            0,
+            1,
+            2
+          ],
+          "9": []
+        },
+        "geometry": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "16": [],
+          "17": [],
+          "18": [
+            0,
+            1
+          ],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            5,
+            4,
+            2,
+            6,
+            3,
+            1
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0
+          ],
+          "3": [
+            0
+          ],
+          "30": [
+            0,
+            3,
+            1,
+            2,
+            4,
+            5
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            4,
+            5,
+            2,
+            3
+          ],
+          "38": [],
+          "39": [],
+          "4": [
+            0,
+            1
+          ],
+          "40": [
+            0
+          ],
+          "41": [
+            0,
+            1
+          ],
+          "42": [
+            0,
+            1
+          ],
+          "43": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "44": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "7": [
+            0
+          ],
+          "8": [
+            0,
+            1
+          ],
+          "9": []
+        }
+      },
+      "tau": 0.9935325384140016
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181207",
+      "evaluation_images": 39,
+      "fold": 1,
+      "half": "original_exposed",
+      "local_targets": 9,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        }
+      },
+      "negative_images": 30,
+      "selected": {
+        "D_ONLY": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0
+          ],
+          "91": [],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0
+          ],
+          "96": [
+            0
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "K2": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1,
+            2
+          ],
+          "91": [],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2
+          ],
+          "96": [
+            0,
+            1,
+            2
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "SOURCE_GROUP_Q": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0
+          ],
+          "91": [],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "96": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "crop_geometry": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1,
+            2
+          ],
+          "91": [],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            3,
+            1
+          ],
+          "96": [
+            0,
+            1,
+            2
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "geometry": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0
+          ],
+          "91": [],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "96": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        }
+      },
+      "tau": 0.9972153902053834
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [
+            [
+              205,
+              1
+            ]
+          ],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": [
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": [
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": [
+            [
+              205,
+              1
+            ],
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20190816",
+      "evaluation_images": 15,
+      "fold": 1,
+      "half": "new_second_teacher",
+      "local_targets": 6,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 1,
+          "annotation_negative_union_sum": 0.006239274128915895,
+          "boxes": 6,
+          "opened_images": 5,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 5
+        },
+        "K2": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.02639881492713357,
+          "boxes": 16,
+          "opened_images": 5,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 0,
+          "weak": 5
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.025677847019687762,
+          "boxes": 16,
+          "opened_images": 5,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.02639881492713357,
+          "boxes": 16,
+          "opened_images": 5,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 5
+        },
+        "geometry": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.025677847019687762,
+          "boxes": 16,
+          "opened_images": 5,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 5
+        }
+      },
+      "negative_images": 10,
+      "selected": {
+        "D_ONLY": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [
+            0
+          ],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1
+          ],
+          "205": [
+            0
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0
+          ],
+          "209": [
+            0
+          ],
+          "210": [],
+          "211": []
+        },
+        "K2": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [
+            0,
+            1,
+            2
+          ],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "205": [
+            0,
+            1,
+            2
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0,
+            1,
+            2
+          ],
+          "209": [
+            0,
+            1,
+            2
+          ],
+          "210": [],
+          "211": []
+        },
+        "SOURCE_GROUP_Q": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [
+            0,
+            1
+          ],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "205": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0
+          ],
+          "209": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "210": [],
+          "211": []
+        },
+        "crop_geometry": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [
+            0,
+            1,
+            2
+          ],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            9,
+            6
+          ],
+          "205": [
+            0,
+            1,
+            2
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0,
+            1,
+            2
+          ],
+          "209": [
+            0,
+            1,
+            7
+          ],
+          "210": [],
+          "211": []
+        },
+        "geometry": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [
+            0,
+            1
+          ],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            9,
+            6
+          ],
+          "205": [
+            0,
+            1,
+            2,
+            5
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0,
+            1
+          ],
+          "209": [
+            0,
+            1,
+            7,
+            4
+          ],
+          "210": [],
+          "211": []
+        }
+      },
+      "tau": 0.9961851239204408
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200307",
+      "evaluation_images": 15,
+      "fold": 1,
+      "half": "original_exposed",
+      "local_targets": 5,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 5,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 5,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 5,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 5,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        }
+      },
+      "negative_images": 10,
+      "selected": {
+        "D_ONLY": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [],
+          "253": [
+            0,
+            1,
+            2
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "K2": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [],
+          "253": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "SOURCE_GROUP_Q": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [],
+          "253": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "crop_geometry": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [],
+          "253": [
+            0,
+            1,
+            2,
+            6,
+            3
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "geometry": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [],
+          "253": [
+            0,
+            1,
+            2,
+            6,
+            3
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        }
+      },
+      "tau": 0.9970609545707704
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200331",
+      "evaluation_images": 15,
+      "fold": 1,
+      "half": "new_second_teacher",
+      "local_targets": 3,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.1410106411103355,
+          "boxes": 4,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "K2": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1629088702938361,
+          "boxes": 10,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 1,
+          "weak": 1
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 5,
+          "annotation_negative_union_sum": 0.1576241065745556,
+          "boxes": 10,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 2,
+          "weak": 1
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1629088702938361,
+          "boxes": 10,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 1,
+          "weak": 1
+        },
+        "geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 5,
+          "annotation_negative_union_sum": 0.1576241065745556,
+          "boxes": 10,
+          "opened_images": 3,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 2,
+          "weak": 1
+        }
+      },
+      "negative_images": 12,
+      "selected": {
+        "D_ONLY": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [
+            0
+          ],
+          "274": [],
+          "275": [
+            0
+          ],
+          "276": [],
+          "277": [],
+          "278": [
+            0,
+            1
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "K2": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [
+            0,
+            1,
+            2
+          ],
+          "274": [],
+          "275": [
+            0,
+            1,
+            2
+          ],
+          "276": [],
+          "277": [],
+          "278": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "SOURCE_GROUP_Q": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [
+            0,
+            1
+          ],
+          "274": [],
+          "275": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "276": [],
+          "277": [],
+          "278": [
+            0,
+            1,
+            2
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "crop_geometry": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [
+            0,
+            1,
+            2
+          ],
+          "274": [],
+          "275": [
+            0,
+            1,
+            2
+          ],
+          "276": [],
+          "277": [],
+          "278": [
+            0,
+            1,
+            2,
+            6
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "geometry": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [
+            0,
+            1
+          ],
+          "274": [],
+          "275": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "276": [],
+          "277": [],
+          "278": [
+            0,
+            1,
+            2
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        }
+      },
+      "tau": 0.9954337477684022
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200822",
+      "evaluation_images": 8,
+      "fold": 1,
+      "half": "original_exposed",
+      "local_targets": 2,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 1,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 1,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 1
+        }
+      },
+      "negative_images": 6,
+      "selected": {
+        "D_ONLY": {
+          "282": [],
+          "283": [],
+          "284": [
+            0
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [],
+          "289": []
+        },
+        "K2": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [],
+          "289": []
+        },
+        "SOURCE_GROUP_Q": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [],
+          "289": []
+        },
+        "crop_geometry": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [],
+          "289": []
+        },
+        "geometry": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [],
+          "289": []
+        }
+      },
+      "tau": 0.9970609545707704
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [
+            [
+              22,
+              1
+            ],
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [
+            [
+              22,
+              1
+            ],
+            [
+              22,
+              2
+            ]
+          ],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [
+            [
+              22,
+              1
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "date": "20180821",
+      "evaluation_images": 56,
+      "fold": 2,
+      "half": "original_exposed",
+      "local_targets": 13,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.566648288985025,
+          "boxes": 12,
+          "opened_images": 12,
+          "parent_event_support": 1,
+          "strict": 9,
+          "unknown": 0,
+          "weak": 11
+        },
+        "K2": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.7322009890074287,
+          "boxes": 36,
+          "opened_images": 12,
+          "parent_event_support": 1,
+          "strict": 9,
+          "unknown": 0,
+          "weak": 11
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.566648288985025,
+          "boxes": 36,
+          "opened_images": 12,
+          "parent_event_support": 2,
+          "strict": 11,
+          "unknown": 0,
+          "weak": 11
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.7322009890074287,
+          "boxes": 36,
+          "opened_images": 12,
+          "parent_event_support": 1,
+          "strict": 10,
+          "unknown": 0,
+          "weak": 11
+        },
+        "geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.566648288985025,
+          "boxes": 36,
+          "opened_images": 12,
+          "parent_event_support": 2,
+          "strict": 11,
+          "unknown": 1,
+          "weak": 11
+        }
+      },
+      "negative_images": 44,
+      "selected": {
+        "D_ONLY": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0
+          ],
+          "3": [
+            0
+          ],
+          "30": [
+            0
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0
+          ],
+          "38": [],
+          "39": [],
+          "4": [],
+          "40": [
+            0
+          ],
+          "41": [
+            0
+          ],
+          "42": [
+            0
+          ],
+          "43": [
+            0
+          ],
+          "44": [
+            0
+          ],
+          "45": [
+            0
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [],
+          "7": [
+            0
+          ],
+          "8": [],
+          "9": []
+        },
+        "K2": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            1,
+            2
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0,
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1,
+            2
+          ],
+          "30": [
+            0,
+            1,
+            2
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            2
+          ],
+          "38": [],
+          "39": [],
+          "4": [],
+          "40": [
+            0,
+            1,
+            2
+          ],
+          "41": [
+            0,
+            1,
+            2
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            1,
+            2
+          ],
+          "44": [
+            0,
+            1,
+            2
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [],
+          "7": [
+            0,
+            1,
+            2
+          ],
+          "8": [],
+          "9": []
+        },
+        "SOURCE_GROUP_Q": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0,
+            1
+          ],
+          "3": [
+            0
+          ],
+          "30": [
+            0,
+            1,
+            2
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "38": [],
+          "39": [],
+          "4": [],
+          "40": [
+            0,
+            1
+          ],
+          "41": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "44": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [],
+          "7": [
+            0
+          ],
+          "8": [],
+          "9": []
+        },
+        "crop_geometry": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            3,
+            1
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0,
+            1,
+            2
+          ],
+          "3": [
+            0,
+            1,
+            2
+          ],
+          "30": [
+            0,
+            2,
+            1
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            3,
+            1
+          ],
+          "38": [],
+          "39": [],
+          "4": [],
+          "40": [
+            0,
+            1,
+            2
+          ],
+          "41": [
+            0,
+            1,
+            2
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            3,
+            1
+          ],
+          "44": [
+            0,
+            3,
+            2
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [],
+          "7": [
+            0,
+            2,
+            1
+          ],
+          "8": [],
+          "9": []
+        },
+        "geometry": {
+          "0": [],
+          "1": [],
+          "10": [],
+          "11": [],
+          "12": [],
+          "13": [],
+          "14": [],
+          "15": [],
+          "16": [],
+          "17": [],
+          "18": [],
+          "19": [],
+          "2": [],
+          "20": [],
+          "21": [],
+          "22": [
+            0,
+            3,
+            1,
+            4,
+            2,
+            6
+          ],
+          "23": [],
+          "24": [],
+          "25": [],
+          "26": [],
+          "27": [],
+          "28": [],
+          "29": [
+            0
+          ],
+          "3": [
+            0
+          ],
+          "30": [
+            0,
+            2,
+            1,
+            4
+          ],
+          "31": [],
+          "32": [],
+          "33": [],
+          "34": [],
+          "35": [],
+          "36": [],
+          "37": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "38": [],
+          "39": [],
+          "4": [],
+          "40": [
+            0,
+            1
+          ],
+          "41": [
+            0,
+            1,
+            2
+          ],
+          "42": [
+            0,
+            1,
+            2
+          ],
+          "43": [
+            0,
+            3,
+            1,
+            2
+          ],
+          "44": [
+            0,
+            3,
+            2,
+            1
+          ],
+          "45": [
+            0,
+            1,
+            2
+          ],
+          "46": [],
+          "47": [],
+          "48": [],
+          "49": [],
+          "5": [],
+          "50": [],
+          "51": [],
+          "52": [],
+          "53": [],
+          "54": [],
+          "55": [],
+          "6": [],
+          "7": [
+            0
+          ],
+          "8": [],
+          "9": []
+        }
+      },
+      "tau": 0.9976251721382142
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181219",
+      "evaluation_images": 45,
+      "fold": 2,
+      "half": "new_second_teacher",
+      "local_targets": 45,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        }
+      },
+      "negative_images": 34,
+      "selected": {
+        "D_ONLY": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "K2": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "SOURCE_GROUP_Q": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "crop_geometry": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "geometry": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        }
+      },
+      "tau": 0.9981616139411927
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": [
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": [
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": [
+            [
+              209,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20190816",
+      "evaluation_images": 15,
+      "fold": 2,
+      "half": "original_exposed",
+      "local_targets": 6,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 4,
+          "opened_images": 4,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 4
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 12,
+          "opened_images": 4,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 12,
+          "opened_images": 4,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 5
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 12,
+          "opened_images": 4,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 0,
+          "weak": 5
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 12,
+          "opened_images": 4,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 0,
+          "weak": 5
+        }
+      },
+      "negative_images": 10,
+      "selected": {
+        "D_ONLY": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [],
+          "202": [],
+          "203": [],
+          "204": [
+            0
+          ],
+          "205": [
+            0
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0
+          ],
+          "209": [
+            0
+          ],
+          "210": [],
+          "211": []
+        },
+        "K2": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2
+          ],
+          "205": [
+            0,
+            1,
+            2
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0,
+            1,
+            2
+          ],
+          "209": [
+            0,
+            1,
+            2
+          ],
+          "210": [],
+          "211": []
+        },
+        "SOURCE_GROUP_Q": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2
+          ],
+          "205": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0
+          ],
+          "209": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "210": [],
+          "211": []
+        },
+        "crop_geometry": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2
+          ],
+          "205": [
+            0,
+            3,
+            1
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0,
+            1,
+            2
+          ],
+          "209": [
+            0,
+            2,
+            3
+          ],
+          "210": [],
+          "211": []
+        },
+        "geometry": {
+          "197": [],
+          "198": [],
+          "199": [],
+          "200": [],
+          "201": [],
+          "202": [],
+          "203": [],
+          "204": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "205": [
+            0,
+            3,
+            1,
+            4
+          ],
+          "206": [],
+          "207": [],
+          "208": [
+            0
+          ],
+          "209": [
+            0,
+            2,
+            3
+          ],
+          "210": [],
+          "211": []
+        }
+      },
+      "tau": 0.9978938698768617
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20190908",
+      "evaluation_images": 10,
+      "fold": 2,
+      "half": "new_second_teacher",
+      "local_targets": 5,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 2,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        }
+      },
+      "negative_images": 5,
+      "selected": {
+        "D_ONLY": {
+          "212": [],
+          "213": [],
+          "214": [
+            0
+          ],
+          "215": [],
+          "216": [],
+          "217": [],
+          "218": [],
+          "219": [
+            0
+          ],
+          "220": [],
+          "221": []
+        },
+        "K2": {
+          "212": [],
+          "213": [],
+          "214": [
+            0,
+            1,
+            2
+          ],
+          "215": [],
+          "216": [],
+          "217": [],
+          "218": [],
+          "219": [
+            0,
+            1,
+            2
+          ],
+          "220": [],
+          "221": []
+        },
+        "SOURCE_GROUP_Q": {
+          "212": [],
+          "213": [],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "215": [],
+          "216": [],
+          "217": [],
+          "218": [],
+          "219": [
+            0
+          ],
+          "220": [],
+          "221": []
+        },
+        "crop_geometry": {
+          "212": [],
+          "213": [],
+          "214": [
+            0,
+            1,
+            5
+          ],
+          "215": [],
+          "216": [],
+          "217": [],
+          "218": [],
+          "219": [
+            0,
+            1,
+            4
+          ],
+          "220": [],
+          "221": []
+        },
+        "geometry": {
+          "212": [],
+          "213": [],
+          "214": [
+            0,
+            1,
+            5,
+            2
+          ],
+          "215": [],
+          "216": [],
+          "217": [],
+          "218": [],
+          "219": [
+            0,
+            1
+          ],
+          "220": [],
+          "221": []
+        }
+      },
+      "tau": 0.9976251721382142
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200319",
+      "evaluation_images": 6,
+      "fold": 2,
+      "half": "new_second_teacher",
+      "local_targets": 2,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 0,
+          "opened_images": 0,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        }
+      },
+      "negative_images": 4,
+      "selected": {
+        "D_ONLY": {
+          "261": [],
+          "262": [],
+          "263": [],
+          "264": [],
+          "265": [],
+          "266": []
+        },
+        "K2": {
+          "261": [],
+          "262": [],
+          "263": [],
+          "264": [],
+          "265": [],
+          "266": []
+        },
+        "SOURCE_GROUP_Q": {
+          "261": [],
+          "262": [],
+          "263": [],
+          "264": [],
+          "265": [],
+          "266": []
+        },
+        "crop_geometry": {
+          "261": [],
+          "262": [],
+          "263": [],
+          "264": [],
+          "265": [],
+          "266": []
+        },
+        "geometry": {
+          "261": [],
+          "262": [],
+          "263": [],
+          "264": [],
+          "265": [],
+          "266": []
+        }
+      },
+      "tau": 0.9976251721382142
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200331",
+      "evaluation_images": 15,
+      "fold": 2,
+      "half": "original_exposed",
+      "local_targets": 3,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.4556584221907769,
+          "boxes": 3,
+          "opened_images": 3,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "K2": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.6147364459410671,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.653835135071759,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.6013330298250327,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "geometry": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 0.654774614785884,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        }
+      },
+      "negative_images": 12,
+      "selected": {
+        "D_ONLY": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [],
+          "274": [
+            0
+          ],
+          "275": [],
+          "276": [],
+          "277": [
+            0
+          ],
+          "278": [
+            0
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "K2": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [],
+          "274": [
+            0,
+            1,
+            2
+          ],
+          "275": [],
+          "276": [],
+          "277": [
+            0,
+            1,
+            2
+          ],
+          "278": [
+            0,
+            1,
+            2
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "SOURCE_GROUP_Q": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [],
+          "274": [
+            0
+          ],
+          "275": [],
+          "276": [],
+          "277": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "278": [
+            0,
+            1,
+            2
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "crop_geometry": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [],
+          "274": [
+            0,
+            1,
+            2
+          ],
+          "275": [],
+          "276": [],
+          "277": [
+            0,
+            3,
+            1
+          ],
+          "278": [
+            0,
+            1,
+            2
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        },
+        "geometry": {
+          "267": [],
+          "268": [],
+          "269": [],
+          "270": [],
+          "271": [],
+          "272": [],
+          "273": [],
+          "274": [
+            0,
+            1
+          ],
+          "275": [],
+          "276": [],
+          "277": [
+            0,
+            3,
+            1,
+            2,
+            4
+          ],
+          "278": [
+            0,
+            1
+          ],
+          "279": [],
+          "280": [],
+          "281": []
+        }
+      },
+      "tau": 0.9960079193115235
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20180914",
+      "evaluation_images": 25,
+      "fold": 3,
+      "half": "new_second_teacher",
+      "local_targets": 12,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.19563347212773807,
+          "boxes": 2,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "K2": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.7600515629710616,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.6899745732599695,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.7600515629710616,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 6,
+          "annotation_negative_union_sum": 0.6899745732599695,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        }
+      },
+      "negative_images": 13,
+      "selected": {
+        "D_ONLY": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [
+            0
+          ],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0
+          ],
+          "79": [],
+          "80": []
+        },
+        "K2": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [
+            0,
+            1,
+            2
+          ],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2
+          ],
+          "79": [],
+          "80": []
+        },
+        "SOURCE_GROUP_Q": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [
+            0,
+            1
+          ],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "79": [],
+          "80": []
+        },
+        "crop_geometry": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [
+            0,
+            1,
+            2
+          ],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2
+          ],
+          "79": [],
+          "80": []
+        },
+        "geometry": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [
+            0,
+            1
+          ],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "79": [],
+          "80": []
+        }
+      },
+      "tau": 0.9082641601562501
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181219",
+      "evaluation_images": 45,
+      "fold": 3,
+      "half": "original_exposed",
+      "local_targets": 45,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 2,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 6,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        }
+      },
+      "negative_images": 34,
+      "selected": {
+        "D_ONLY": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [
+            0
+          ],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [
+            0
+          ],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "K2": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [
+            0,
+            1,
+            2
+          ],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [
+            0,
+            1,
+            2
+          ],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "SOURCE_GROUP_Q": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [
+            0,
+            1
+          ],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "crop_geometry": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [
+            0,
+            1,
+            2
+          ],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [
+            0,
+            1,
+            3
+          ],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        },
+        "geometry": {
+          "120": [],
+          "121": [],
+          "122": [],
+          "123": [],
+          "124": [],
+          "125": [],
+          "126": [],
+          "127": [],
+          "128": [],
+          "129": [],
+          "130": [],
+          "131": [],
+          "132": [],
+          "133": [],
+          "134": [],
+          "135": [],
+          "136": [],
+          "137": [],
+          "138": [],
+          "139": [],
+          "140": [],
+          "141": [],
+          "142": [],
+          "143": [],
+          "144": [],
+          "145": [],
+          "146": [],
+          "147": [],
+          "148": [],
+          "149": [],
+          "150": [],
+          "151": [],
+          "152": [],
+          "153": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "154": [],
+          "155": [],
+          "156": [],
+          "157": [],
+          "158": [],
+          "159": [],
+          "160": [
+            0,
+            1
+          ],
+          "161": [],
+          "162": [],
+          "163": [],
+          "164": []
+        }
+      },
+      "tau": 0.9846466183662416
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181231",
+      "evaluation_images": 32,
+      "fold": 3,
+      "half": "new_second_teacher",
+      "local_targets": 15,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 3,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 4
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 4
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 9,
+          "opened_images": 3,
+          "parent_event_support": 2,
+          "strict": 3,
+          "unknown": 0,
+          "weak": 3
+        }
+      },
+      "negative_images": 19,
+      "selected": {
+        "D_ONLY": {
+          "165": [],
+          "166": [],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [],
+          "173": [],
+          "174": [],
+          "175": [],
+          "176": [],
+          "177": [
+            0
+          ],
+          "178": [
+            0
+          ],
+          "179": [
+            0
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "K2": {
+          "165": [],
+          "166": [],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [],
+          "173": [],
+          "174": [],
+          "175": [],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2
+          ],
+          "178": [
+            0,
+            1,
+            2
+          ],
+          "179": [
+            0,
+            1,
+            2
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "SOURCE_GROUP_Q": {
+          "165": [],
+          "166": [],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [],
+          "173": [],
+          "174": [],
+          "175": [],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "178": [
+            0,
+            1
+          ],
+          "179": [
+            0
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "crop_geometry": {
+          "165": [],
+          "166": [],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [],
+          "173": [],
+          "174": [],
+          "175": [],
+          "176": [],
+          "177": [
+            0,
+            1,
+            3
+          ],
+          "178": [
+            0,
+            1,
+            2
+          ],
+          "179": [
+            0,
+            1,
+            2
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "geometry": {
+          "165": [],
+          "166": [],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [],
+          "173": [],
+          "174": [],
+          "175": [],
+          "176": [],
+          "177": [
+            0,
+            1,
+            3,
+            4,
+            2,
+            5
+          ],
+          "178": [
+            0,
+            1
+          ],
+          "179": [
+            0
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        }
+      },
+      "tau": 0.9689921736717225
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20190908",
+      "evaluation_images": 10,
+      "fold": 3,
+      "half": "original_exposed",
+      "local_targets": 5,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.20045107355674374,
+          "boxes": 17,
+          "opened_images": 7,
+          "parent_event_support": 1,
+          "strict": 3,
+          "unknown": 3,
+          "weak": 4
+        },
+        "K2": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.4314356641783607,
+          "boxes": 31,
+          "opened_images": 7,
+          "parent_event_support": 1,
+          "strict": 4,
+          "unknown": 4,
+          "weak": 5
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.4600176400736713,
+          "boxes": 31,
+          "opened_images": 7,
+          "parent_event_support": 1,
+          "strict": 4,
+          "unknown": 3,
+          "weak": 5
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.4314356641783607,
+          "boxes": 31,
+          "opened_images": 7,
+          "parent_event_support": 1,
+          "strict": 4,
+          "unknown": 4,
+          "weak": 5
+        },
+        "geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.4600176400736713,
+          "boxes": 31,
+          "opened_images": 7,
+          "parent_event_support": 1,
+          "strict": 4,
+          "unknown": 3,
+          "weak": 5
+        }
+      },
+      "negative_images": 5,
+      "selected": {
+        "D_ONLY": {
+          "212": [],
+          "213": [
+            0
+          ],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "215": [],
+          "216": [],
+          "217": [
+            0,
+            1
+          ],
+          "218": [
+            0,
+            1
+          ],
+          "219": [
+            0
+          ],
+          "220": [
+            0,
+            1,
+            2
+          ],
+          "221": [
+            0
+          ]
+        },
+        "K2": {
+          "212": [],
+          "213": [
+            0,
+            1,
+            2
+          ],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "215": [],
+          "216": [],
+          "217": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "218": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "219": [
+            0,
+            1,
+            2
+          ],
+          "220": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "221": [
+            0,
+            1,
+            2
+          ]
+        },
+        "SOURCE_GROUP_Q": {
+          "212": [],
+          "213": [
+            0,
+            1
+          ],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "215": [],
+          "216": [],
+          "217": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "218": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "219": [
+            0,
+            1,
+            2
+          ],
+          "220": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "221": [
+            0,
+            1
+          ]
+        },
+        "crop_geometry": {
+          "212": [],
+          "213": [
+            0,
+            1,
+            2
+          ],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7,
+            8
+          ],
+          "215": [],
+          "216": [],
+          "217": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "218": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "219": [
+            0,
+            1,
+            2
+          ],
+          "220": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "221": [
+            0,
+            1,
+            2
+          ]
+        },
+        "geometry": {
+          "212": [],
+          "213": [
+            0,
+            1
+          ],
+          "214": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "215": [],
+          "216": [],
+          "217": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "218": [
+            0,
+            1,
+            2,
+            4,
+            3,
+            5
+          ],
+          "219": [
+            0,
+            1,
+            2
+          ],
+          "220": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "221": [
+            0,
+            1
+          ]
+        }
+      },
+      "tau": 0.8618174791336061
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200224",
+      "evaluation_images": 24,
+      "fold": 3,
+      "half": "new_second_teacher",
+      "local_targets": 12,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 10,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 2,
+          "weak": 5
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 22,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 5,
+          "weak": 6
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 22,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 4,
+          "weak": 5
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 22,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 5,
+          "weak": 6
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 22,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 4,
+          "weak": 5
+        }
+      },
+      "negative_images": 15,
+      "selected": {
+        "D_ONLY": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0
+          ],
+          "229": [
+            0
+          ],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [],
+          "244": [
+            0,
+            1
+          ],
+          "245": []
+        },
+        "K2": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2
+          ],
+          "229": [
+            0,
+            1,
+            2
+          ],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            2
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [],
+          "244": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "245": []
+        },
+        "SOURCE_GROUP_Q": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "229": [
+            0
+          ],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            2
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [],
+          "244": [
+            0,
+            1,
+            2
+          ],
+          "245": []
+        },
+        "crop_geometry": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2
+          ],
+          "229": [
+            0,
+            1,
+            2
+          ],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            2
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [],
+          "244": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "245": []
+        },
+        "geometry": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "229": [
+            0
+          ],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            2
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [],
+          "244": [
+            0,
+            1,
+            2
+          ],
+          "245": []
+        }
+      },
+      "tau": 0.9689921736717225
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200319",
+      "evaluation_images": 6,
+      "fold": 3,
+      "half": "original_exposed",
+      "local_targets": 2,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        }
+      },
+      "negative_images": 4,
+      "selected": {
+        "D_ONLY": {
+          "261": [],
+          "262": [
+            0,
+            1
+          ],
+          "263": [],
+          "264": [],
+          "265": [
+            0
+          ],
+          "266": []
+        },
+        "K2": {
+          "261": [],
+          "262": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "263": [],
+          "264": [],
+          "265": [
+            0,
+            1,
+            2
+          ],
+          "266": []
+        },
+        "SOURCE_GROUP_Q": {
+          "261": [],
+          "262": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "263": [],
+          "264": [],
+          "265": [
+            0,
+            1,
+            2
+          ],
+          "266": []
+        },
+        "crop_geometry": {
+          "261": [],
+          "262": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "263": [],
+          "264": [],
+          "265": [
+            0,
+            1,
+            3
+          ],
+          "266": []
+        },
+        "geometry": {
+          "261": [],
+          "262": [
+            0,
+            1,
+            2
+          ],
+          "263": [],
+          "264": [],
+          "265": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "266": []
+        }
+      },
+      "tau": 0.9641263484954835
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20180914",
+      "evaluation_images": 25,
+      "fold": 4,
+      "half": "original_exposed",
+      "local_targets": 12,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.12835711754206214,
+          "boxes": 3,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "K2": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1612030396036191,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1612030396036191,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1612030396036191,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        },
+        "geometry": {
+          "annotation_negative_alarms": 2,
+          "annotation_negative_boxes": 7,
+          "annotation_negative_union_sum": 0.1613968752644648,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 0,
+          "strict": 0,
+          "unknown": 0,
+          "weak": 0
+        }
+      },
+      "negative_images": 13,
+      "selected": {
+        "D_ONLY": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1
+          ],
+          "79": [
+            0
+          ],
+          "80": []
+        },
+        "K2": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "79": [
+            0,
+            1,
+            2
+          ],
+          "80": []
+        },
+        "SOURCE_GROUP_Q": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "79": [
+            0,
+            1,
+            2
+          ],
+          "80": []
+        },
+        "crop_geometry": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "79": [
+            0,
+            1,
+            2
+          ],
+          "80": []
+        },
+        "geometry": {
+          "56": [],
+          "57": [],
+          "58": [],
+          "59": [],
+          "60": [],
+          "61": [],
+          "62": [],
+          "63": [],
+          "64": [],
+          "65": [],
+          "66": [],
+          "67": [],
+          "68": [],
+          "69": [],
+          "70": [],
+          "71": [],
+          "72": [],
+          "73": [],
+          "74": [],
+          "75": [],
+          "76": [],
+          "77": [],
+          "78": [
+            0,
+            1,
+            2
+          ],
+          "79": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "80": []
+        }
+      },
+      "tau": 0.07351429760456087
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181207",
+      "evaluation_images": 39,
+      "fold": 4,
+      "half": "new_second_teacher",
+      "local_targets": 9,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 1,
+          "annotation_negative_union_sum": 0.0073749752034564155,
+          "boxes": 9,
+          "opened_images": 7,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        },
+        "K2": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.013775159431730799,
+          "boxes": 23,
+          "opened_images": 7,
+          "parent_event_support": 2,
+          "strict": 6,
+          "unknown": 0,
+          "weak": 6
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.0073749752034564155,
+          "boxes": 23,
+          "opened_images": 7,
+          "parent_event_support": 2,
+          "strict": 6,
+          "unknown": 0,
+          "weak": 6
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 3,
+          "annotation_negative_union_sum": 0.013775159431730799,
+          "boxes": 23,
+          "opened_images": 7,
+          "parent_event_support": 2,
+          "strict": 6,
+          "unknown": 0,
+          "weak": 6
+        },
+        "geometry": {
+          "annotation_negative_alarms": 1,
+          "annotation_negative_boxes": 2,
+          "annotation_negative_union_sum": 0.0073749752034564155,
+          "boxes": 23,
+          "opened_images": 7,
+          "parent_event_support": 2,
+          "strict": 6,
+          "unknown": 0,
+          "weak": 6
+        }
+      },
+      "negative_images": 30,
+      "selected": {
+        "D_ONLY": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [
+            0
+          ],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [
+            0
+          ],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [
+            0
+          ],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0
+          ],
+          "91": [
+            0,
+            1
+          ],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1
+          ],
+          "96": [
+            0
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "K2": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [
+            0,
+            1,
+            2
+          ],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [
+            0,
+            1,
+            2
+          ],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [
+            0,
+            1,
+            2
+          ],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1,
+            2
+          ],
+          "91": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "96": [
+            0,
+            1,
+            2
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "SOURCE_GROUP_Q": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [
+            0,
+            1
+          ],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [
+            0,
+            1
+          ],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [
+            0,
+            1
+          ],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1
+          ],
+          "91": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2
+          ],
+          "96": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "crop_geometry": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [
+            0,
+            1,
+            2
+          ],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [
+            0,
+            1,
+            2
+          ],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [
+            0,
+            1,
+            2
+          ],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1,
+            2
+          ],
+          "91": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "96": [
+            0,
+            1,
+            2
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        },
+        "geometry": {
+          "100": [],
+          "101": [],
+          "102": [],
+          "103": [],
+          "104": [],
+          "105": [],
+          "106": [],
+          "107": [],
+          "108": [],
+          "109": [
+            0,
+            1
+          ],
+          "110": [],
+          "111": [],
+          "112": [],
+          "113": [],
+          "114": [],
+          "115": [],
+          "116": [
+            0,
+            1
+          ],
+          "117": [],
+          "118": [],
+          "119": [],
+          "81": [],
+          "82": [],
+          "83": [],
+          "84": [],
+          "85": [
+            0,
+            1
+          ],
+          "86": [],
+          "87": [],
+          "88": [],
+          "89": [],
+          "90": [
+            0,
+            1
+          ],
+          "91": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "92": [],
+          "93": [],
+          "94": [],
+          "95": [
+            0,
+            1,
+            2
+          ],
+          "96": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "97": [],
+          "98": [],
+          "99": []
+        }
+      },
+      "tau": 0.8353747725486756
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20181231",
+      "evaluation_images": 32,
+      "fold": 4,
+      "half": "original_exposed",
+      "local_targets": 15,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 9,
+          "annotation_negative_union_sum": 1.858707394030947,
+          "boxes": 22,
+          "opened_images": 8,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        },
+        "K2": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 15,
+          "annotation_negative_union_sum": 2.1975758759774333,
+          "boxes": 38,
+          "opened_images": 8,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 14,
+          "annotation_negative_union_sum": 2.3807001642795003,
+          "boxes": 38,
+          "opened_images": 8,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 15,
+          "annotation_negative_union_sum": 2.1975758759774333,
+          "boxes": 38,
+          "opened_images": 8,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        },
+        "geometry": {
+          "annotation_negative_alarms": 3,
+          "annotation_negative_boxes": 16,
+          "annotation_negative_union_sum": 2.3809568011741478,
+          "boxes": 38,
+          "opened_images": 8,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 0,
+          "weak": 6
+        }
+      },
+      "negative_images": 19,
+      "selected": {
+        "D_ONLY": {
+          "165": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "166": [
+            0
+          ],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [
+            0,
+            1
+          ],
+          "173": [
+            0,
+            1
+          ],
+          "174": [],
+          "175": [
+            0
+          ],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2
+          ],
+          "178": [
+            0,
+            1,
+            2
+          ],
+          "179": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "K2": {
+          "165": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "166": [
+            0,
+            1,
+            2
+          ],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "173": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "174": [],
+          "175": [
+            0,
+            1,
+            2
+          ],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "178": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "179": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "SOURCE_GROUP_Q": {
+          "165": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "166": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "173": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "174": [],
+          "175": [
+            0,
+            1
+          ],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "178": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "179": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "crop_geometry": {
+          "165": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7,
+            6
+          ],
+          "166": [
+            0,
+            2,
+            1
+          ],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "173": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "174": [],
+          "175": [
+            0,
+            1,
+            2
+          ],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "178": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "179": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        },
+        "geometry": {
+          "165": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            7
+          ],
+          "166": [
+            0,
+            2,
+            1,
+            3
+          ],
+          "167": [],
+          "168": [],
+          "169": [],
+          "170": [],
+          "171": [],
+          "172": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "173": [
+            0,
+            1,
+            2,
+            3,
+            5
+          ],
+          "174": [],
+          "175": [
+            0,
+            1
+          ],
+          "176": [],
+          "177": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "178": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "179": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+          ],
+          "180": [],
+          "181": [],
+          "182": [],
+          "183": [],
+          "184": [],
+          "185": [],
+          "186": [],
+          "187": [],
+          "188": [],
+          "189": [],
+          "190": [],
+          "191": [],
+          "192": [],
+          "193": [],
+          "194": [],
+          "195": [],
+          "196": []
+        }
+      },
+      "tau": 0.07351429760456087
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": [
+            [
+              243,
+              2
+            ]
+          ]
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [
+            [
+              243,
+              2
+            ]
+          ],
+          "lost": []
+        }
+      },
+      "date": "20200224",
+      "evaluation_images": 24,
+      "fold": 4,
+      "half": "original_exposed",
+      "local_targets": 12,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 8,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 1,
+          "weak": 5
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 20,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 2,
+          "weak": 6
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 20,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 2,
+          "weak": 7
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 20,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 4,
+          "unknown": 1,
+          "weak": 7
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 20,
+          "opened_images": 6,
+          "parent_event_support": 2,
+          "strict": 5,
+          "unknown": 2,
+          "weak": 7
+        }
+      },
+      "negative_images": 15,
+      "selected": {
+        "D_ONLY": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0
+          ],
+          "229": [],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [
+            0
+          ],
+          "244": [
+            0
+          ],
+          "245": []
+        },
+        "K2": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2
+          ],
+          "229": [],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            2
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            2
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [
+            0,
+            1,
+            2
+          ],
+          "244": [
+            0,
+            1,
+            2
+          ],
+          "245": []
+        },
+        "SOURCE_GROUP_Q": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1
+          ],
+          "229": [],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "244": [
+            0,
+            1
+          ],
+          "245": []
+        },
+        "crop_geometry": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1,
+            2
+          ],
+          "229": [],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            3
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1,
+            4
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [
+            0,
+            4,
+            1
+          ],
+          "244": [
+            0,
+            1,
+            3
+          ],
+          "245": []
+        },
+        "geometry": {
+          "222": [],
+          "223": [],
+          "224": [],
+          "225": [],
+          "226": [],
+          "227": [],
+          "228": [
+            0,
+            1
+          ],
+          "229": [],
+          "230": [],
+          "231": [],
+          "232": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "233": [],
+          "234": [],
+          "235": [],
+          "236": [
+            0,
+            1,
+            3,
+            2
+          ],
+          "237": [],
+          "238": [],
+          "239": [
+            0,
+            1
+          ],
+          "240": [],
+          "241": [],
+          "242": [],
+          "243": [
+            0,
+            4,
+            1,
+            2
+          ],
+          "244": [
+            0,
+            1,
+            3
+          ],
+          "245": []
+        }
+      },
+      "tau": 0.8679991960525514
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200307",
+      "evaluation_images": 15,
+      "fold": 4,
+      "half": "new_second_teacher",
+      "local_targets": 5,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 4,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 1,
+          "unknown": 0,
+          "weak": 2
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 8,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 8,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 8,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 8,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        }
+      },
+      "negative_images": 10,
+      "selected": {
+        "D_ONLY": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [
+            0
+          ],
+          "253": [
+            0,
+            1,
+            2
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "K2": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [
+            0,
+            1,
+            2
+          ],
+          "253": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "SOURCE_GROUP_Q": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [
+            0,
+            1,
+            2
+          ],
+          "253": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "crop_geometry": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [
+            0,
+            1,
+            2
+          ],
+          "253": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        },
+        "geometry": {
+          "246": [],
+          "247": [],
+          "248": [],
+          "249": [],
+          "250": [],
+          "251": [],
+          "252": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "253": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "254": [],
+          "255": [],
+          "256": [],
+          "257": [],
+          "258": [],
+          "259": [],
+          "260": []
+        }
+      },
+      "tau": 0.8353747725486756
+    },
+    {
+      "changes": {
+        "SOURCE_GROUP_Q_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "crop_geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_K2": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_SOURCE_GROUP_Q": {
+          "gained": [],
+          "lost": []
+        },
+        "geometry_vs_crop_geometry": {
+          "gained": [],
+          "lost": []
+        }
+      },
+      "date": "20200822",
+      "evaluation_images": 8,
+      "fold": 4,
+      "half": "new_second_teacher",
+      "local_targets": 2,
+      "metrics": {
+        "D_ONLY": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 3,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "K2": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "SOURCE_GROUP_Q": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "crop_geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        },
+        "geometry": {
+          "annotation_negative_alarms": 0,
+          "annotation_negative_boxes": 0,
+          "annotation_negative_union_sum": 0.0,
+          "boxes": 7,
+          "opened_images": 2,
+          "parent_event_support": 1,
+          "strict": 2,
+          "unknown": 0,
+          "weak": 2
+        }
+      },
+      "negative_images": 6,
+      "selected": {
+        "D_ONLY": {
+          "282": [],
+          "283": [],
+          "284": [
+            0
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [
+            0,
+            1
+          ],
+          "289": []
+        },
+        "K2": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "289": []
+        },
+        "SOURCE_GROUP_Q": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            1,
+            2
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "289": []
+        },
+        "crop_geometry": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            2,
+            1
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "289": []
+        },
+        "geometry": {
+          "282": [],
+          "283": [],
+          "284": [
+            0,
+            2,
+            1
+          ],
+          "285": [],
+          "286": [],
+          "287": [],
+          "288": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "289": []
+        }
+      },
+      "tau": 0.8353747725486756
+    }
+  ],
+  "halves": {
+    "new_second_teacher": {
+      "D_ONLY": {
+        "annotation_negative_alarms": 14,
+        "annotation_negative_boxes": 15,
+        "annotation_negative_union_sum": 2.6581305205034367,
+        "boxes": 63,
+        "opened_images": 50,
+        "parent_event_support": 13,
+        "strict": 29,
+        "unknown": 2,
+        "weak": 37
+      },
+      "K2": {
+        "annotation_negative_alarms": 14,
+        "annotation_negative_boxes": 43,
+        "annotation_negative_union_sum": 4.042557371272881,
+        "boxes": 163,
+        "opened_images": 50,
+        "parent_event_support": 14,
+        "strict": 33,
+        "unknown": 6,
+        "weak": 39
+      },
+      "SOURCE_GROUP_Q": {
+        "annotation_negative_alarms": 14,
+        "annotation_negative_boxes": 34,
+        "annotation_negative_union_sum": 3.6106489573226828,
+        "boxes": 163,
+        "opened_images": 50,
+        "parent_event_support": 14,
+        "strict": 35,
+        "unknown": 7,
+        "weak": 37
+      },
+      "crop_geometry": {
+        "annotation_negative_alarms": 14,
+        "annotation_negative_boxes": 43,
+        "annotation_negative_union_sum": 4.237310162571757,
+        "boxes": 163,
+        "opened_images": 50,
+        "parent_event_support": 13,
+        "strict": 32,
+        "unknown": 7,
+        "weak": 39
+      },
+      "geometry": {
+        "annotation_negative_alarms": 14,
+        "annotation_negative_boxes": 35,
+        "annotation_negative_union_sum": 4.090007860842471,
+        "boxes": 163,
+        "opened_images": 50,
+        "parent_event_support": 14,
+        "strict": 33,
+        "unknown": 7,
+        "weak": 37
+      }
+    },
+    "original_exposed": {
+      "D_ONLY": {
+        "annotation_negative_alarms": 12,
+        "annotation_negative_boxes": 20,
+        "annotation_negative_union_sum": 3.2098222963055547,
+        "boxes": 81,
+        "opened_images": 51,
+        "parent_event_support": 13,
+        "strict": 32,
+        "unknown": 4,
+        "weak": 39
+      },
+      "K2": {
+        "annotation_negative_alarms": 12,
+        "annotation_negative_boxes": 44,
+        "annotation_negative_union_sum": 4.137152014707909,
+        "boxes": 183,
+        "opened_images": 51,
+        "parent_event_support": 13,
+        "strict": 37,
+        "unknown": 6,
+        "weak": 42
+      },
+      "SOURCE_GROUP_Q": {
+        "annotation_negative_alarms": 12,
+        "annotation_negative_boxes": 39,
+        "annotation_negative_union_sum": 4.222404268013575,
+        "boxes": 183,
+        "opened_images": 51,
+        "parent_event_support": 14,
+        "strict": 39,
+        "unknown": 5,
+        "weak": 43
+      },
+      "crop_geometry": {
+        "annotation_negative_alarms": 12,
+        "annotation_negative_boxes": 44,
+        "annotation_negative_union_sum": 4.123748598591875,
+        "boxes": 183,
+        "opened_images": 51,
+        "parent_event_support": 13,
+        "strict": 36,
+        "unknown": 5,
+        "weak": 43
+      },
+      "geometry": {
+        "annotation_negative_alarms": 12,
+        "annotation_negative_boxes": 41,
+        "annotation_negative_union_sum": 4.223794220283192,
+        "boxes": 183,
+        "opened_images": 51,
+        "parent_event_support": 14,
+        "strict": 38,
+        "unknown": 6,
+        "weak": 43
+      }
+    }
+  },
+  "physical_crops": 290,
+  "physical_targets": 129
+}

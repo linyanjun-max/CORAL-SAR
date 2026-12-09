@@ -1,0 +1,27 @@
+[
+  {
+    "file": "gulf_geometry.json",
+    "original_sha256": "653ec5021e735b838e8adaa2365c180719658471602ef874d1c13781eeddc3d7",
+    "normalization": "byte-identical archived result"
+  },
+  {
+    "file": "primary_summary.json",
+    "original_sha256": "902e68f7e902e7a08cca4a3b6ddeb62f71860b3f65caf878b388b1a8ecbb3c12",
+    "normalization": "byte-identical archived result"
+  },
+  {
+    "file": "nine_methods_selected_rows.json",
+    "original_sha256": "044e3db2f60d9772c01bd3ed05cf78fa2b2622dcbc63b20f2e0b3c545ed942aa",
+    "normalization": "byte-identical archived result"
+  },
+  {
+    "file": "historical_geometry.json",
+    "original_sha256": "de437d67f8a9eb323e49ef82ff831db7d14f4e194e1eaa00f296fead4300b060",
+    "normalization": "byte-identical archived result"
+  },
+  {
+    "file": "nine_methods.json",
+    "original_sha256": "646885b9bb0f0b87d284c9436fdcc32e0d7a4089df2e0e3d735416ca860d75fb",
+    "normalization": "retains rows, per_fold, ablations and checks; omits machine-specific scope input paths"
+  }
+]

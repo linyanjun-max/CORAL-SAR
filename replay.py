@@ -28,6 +28,10 @@ def close(actual, expected, label):
         for k, v in expected.items():
             if k not in actual: raise ValueError(label+': missing '+k)
             close(actual[k],v,label+'/'+k)
+    elif isinstance(expected,list):
+        if not isinstance(actual,list) or len(actual)!=len(expected):
+            raise ValueError(label+': list length/type differs')
+        for i,(a,b) in enumerate(zip(actual,expected)):close(a,b,f'{label}/{i}')
     elif isinstance(expected,(int,float)):
         if not math.isclose(actual,expected,rel_tol=1e-10,abs_tol=1e-10):
             raise ValueError(f'{label}: {actual} != {expected}')
@@ -37,6 +41,8 @@ def close(actual, expected, label):
 def check_archives():
     provenance=read(HERE/'provenance.json')
     for item in provenance['packages']:
+        if Path(item['file']).name != item['file']:
+            raise ValueError('Archive must be a filename')
         if sha(HERE/item['file']) != item['sha256']:
             raise ValueError('Archive SHA mismatch: '+item['file'])
     return provenance['packages']
@@ -44,7 +50,11 @@ def check_archives():
 def load_pack(name):
     with zipfile.ZipFile(HERE/name) as z:
         if z.namelist()!=['pack.json']: raise ValueError('Unexpected archive layout')
-        return json.loads(z.read('pack.json'))
+        raw=z.read('pack.json')
+        item=next(x for x in read(HERE/'provenance.json')['packages'] if x['file']==name)
+        if hashlib.sha256(raw).hexdigest()!=item['uncompressed_sha256']:
+            raise ValueError('Uncompressed export hash mismatch: '+name)
+        return json.loads(raw)
 
 def evaluation_rows(rows, tau):
     values={}
@@ -162,8 +172,9 @@ def main():
         payload=gzip.compress(encode(ledger),mtime=0)
         out=args.output/(Path(name).stem+'_ledgers.json.gz')
         if args.stage=='Verify':
-            if gzip.decompress(out.read_bytes())!=encode(ledger):raise ValueError('Saved allocation ledger differs: '+name)
-        elif out.exists() and out.read_bytes()!=payload:raise ValueError('Preserve different existing ledger: '+str(out))
+            close(json.loads(gzip.decompress(out.read_bytes())),ledger,'Saved allocation ledger '+name)
+        elif out.exists():
+            close(json.loads(gzip.decompress(out.read_bytes())),ledger,'Existing allocation ledger '+name)
         else:out.write_bytes(payload)
     primary_summary={}
     if len(primary)==6:
@@ -184,6 +195,12 @@ def main():
     elif output.exists() and output.read_bytes()!=encode(result):raise ValueError('Use a new output directory')
     else:output.write_bytes(encode(result))
     if 'torch' in sys.modules:raise ValueError('Model runtime imported')
+    files={p.name:sha(p) for p in args.output.iterdir() if p.is_file() and (p.name=='results.json' or p.name.endswith('_ledgers.json.gz'))}
+    receipt=dict(stage=args.stage,archives=names,fold_request_records=len(summaries),files=files,archived_metric_anchors=True,primary_six_seed_and_bootstrap_verified=len(primary)==6,training=False,model_forward=False,image_pixels=False)
+    if args.stage=='Verify':
+        (args.output/'verification.json').write_bytes(encode(receipt))
+    else:
+        (args.output/'run_completion.json').write_bytes(encode(receipt))
     print(f'{args.stage} complete: {len(summaries)} fold/request records; archived metric anchors passed.',flush=True)
 
 if __name__=='__main__':main()

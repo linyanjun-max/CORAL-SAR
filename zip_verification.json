@@ -1,0 +1,9 @@
+{
+  "archives": 21,
+  "single_entry_name": "pack.json",
+  "all_archives_decompressed": true,
+  "independent_reader": "System.IO.Compression.ZipFile",
+  "compressed_and_uncompressed_SHA256_verified_by_replay": true,
+  "training": false,
+  "model_forward": false
+}
