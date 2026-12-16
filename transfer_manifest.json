@@ -308,8 +308,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "8ce838a4d854de22badae310e88ec51e3cf16fd0cc685b14522321fadbfa96d1",
-      "bytes": 9015
+      "sha256": "49ee550ba6e8c7aaa79cb2149cd8fb10ecb7a4e394acfe852280f530ae75de26",
+      "bytes": 8781
     },
     {
       "file": "replay.mjs",
