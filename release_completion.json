@@ -348,9 +348,9 @@
     },
     {
       "file": "transfer_manifest.json",
-      "sha256": "15e4e8cc8dbf04d8d04c154bdae10bad64db6acddaa247774026c9d25dd48592",
-      "bytes": 11455
+      "sha256": "30e9388b42a5bf2207cd7d7c715285b961a85b00d5133b1e1d88239454ef9813",
+      "bytes": 11795
     }
   ],
-  "checksums_sha256": "e1520272ce560261a3911b2dd30ede73b85a9bd264b0f7fe5c78800a6aa73075"
+  "checksums_sha256": "0b165592bdcf29ef6ffe6a0e3ead2cbb45e1ad33403693e8e8b468ce52876117"
 }
