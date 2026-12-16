@@ -318,8 +318,8 @@
     },
     {
       "file": "README.md",
-      "sha256": "8ce838a4d854de22badae310e88ec51e3cf16fd0cc685b14522321fadbfa96d1",
-      "bytes": 9015
+      "sha256": "49ee550ba6e8c7aaa79cb2149cd8fb10ecb7a4e394acfe852280f530ae75de26",
+      "bytes": 8781
     },
     {
       "file": "replay.mjs",
@@ -348,9 +348,9 @@
     },
     {
       "file": "transfer_manifest.json",
-      "sha256": "20d74c16717eb4c900cdeaac9bc34d6e4fc1200889271d9cf2f6af79fe95ec3f",
-      "bytes": 11795
+      "sha256": "15e4e8cc8dbf04d8d04c154bdae10bad64db6acddaa247774026c9d25dd48592",
+      "bytes": 11455
     }
   ],
-  "checksums_sha256": "881992aec7e513c39e214f3aee299f53dfcf95e968b8c96f94dfa3f32d288f35"
+  "checksums_sha256": "e1520272ce560261a3911b2dd30ede73b85a9bd264b0f7fe5c78800a6aa73075"
 }
