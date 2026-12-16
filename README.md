@@ -4,7 +4,7 @@
 
 CORAL allocates a fixed number of residual localization boxes across crops linked by source provenance. It reads frozen detector candidates and preserves alarm identities, every above-threshold box, and the realized additional-box budget. Native coordinates and confidence scores remain unchanged.
 
-This repository provides the manuscript's **selection code, frozen exports, and allocation ledgers**. It is currently private. No public release or archival DOI has been issued.
+This repository provides the manuscript's **selection code, frozen exports, and allocation ledgers**.
 
 ## Reproduce the saved-candidate results
 
@@ -100,6 +100,6 @@ Detector implementations, pretrained checkpoints and original satellite imagery 
 
 ## Publication status
 
-Keep the repository private until the owner chooses to publish. The portable files listed in `release_completion.json` form the checked snapshot. Any `raw_exports/` left from the initial private import is a separate archival copy and is outside this snapshot; it may retain machine-specific metadata and should be reviewed before publication.
+The portable files listed in `release_completion.json` form the checked snapshot. Any `raw_exports/` left from the initial private import is a separate archival copy and is outside this snapshot; it may retain machine-specific metadata and should be reviewed before publication.
 
-Software licensing and the final manuscript repository citation still need an author decision before public release. No archival DOI has been created, and no placeholder DOI should be presented as a real identifier.
+Software licensing and the final manuscript repository citation remain to be finalized. No archival DOI has been created.
